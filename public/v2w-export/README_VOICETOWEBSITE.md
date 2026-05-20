@@ -64,7 +64,7 @@ yarn dev    # → http://localhost:3000
 If the key starts with `sk-svcacct-` it's a service-account key — these also work but the
 underlying project must have credits.
 
-## 🗄️ Cloudflare D1 setup
+## 🗄️ Cloudflare D1 setup (compatible with 3000Studios existing schema)
 
 1. In the Cloudflare dashboard → Workers & Pages → D1 → Create database.
    Name it `voicetowebsite` (or anything).
